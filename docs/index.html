@@ -15,7 +15,7 @@
   <header class="topbar">
     <a class="brand" href="#top" aria-label="SEDA home"><span class="brand-mark">S</span><span>SEDA <small>Cloud security project</small></span></a>
     <nav aria-label="Main navigation">
-      <a href="#overview">Overview</a><a href="#demo">Demo</a><a href="#live-scan">Live scan</a><a href="#workflow">How it works</a><a href="#safety">Safety</a><a href="#video">Video plan</a>
+      <a href="#overview">Overview</a><a href="#demo">Demo</a><a href="#live-scan">Live scan</a><a href="#workflow">How it works</a><a href="#safety">Safety</a>
     </nav>
     <a class="top-cta" href="#demo">Explore demo <span aria-hidden="true">↘</span></a>
   </header>
@@ -103,21 +103,6 @@
     <section class="section run-section" id="run">
       <div class="run-copy"><p class="eyebrow">TRY IT LOCALLY</p><h2>One scan, two report formats.</h2><p>Install the project in a Python environment, sign in using your approved AWS profile, then provide the exact expected account ID. The optional HTML file is self-contained and generated locally.</p><div class="command-block"><div class="command-head"><span><i></i><i></i><i></i> PowerShell</span><button id="copy-command" type="button">Copy command</button></div><pre><code id="scan-command">s3check scan --profile s3-audit --expected-account 123456789012 --output scan-report.json --html-output scan-report.html</code></pre></div><p class="run-note">Replace the example account ID with yours. Keep generated reports private: they may include account IDs, bucket names, caller identity, and security configuration.</p></div>
       <div class="report-visual"><div class="file-card json-file"><span class="file-ext">{ }</span><div><strong>scan-report.json</strong><small>Structured evidence for tools</small></div><span class="file-check">✓</span></div><div class="file-arrow">↓ same scan</div><div class="file-card html-file"><span class="file-ext">▤</span><div><strong>scan-report.html</strong><small>Readable view, opens locally</small></div><span class="file-check">✓</span></div><div class="privacy-lock">⌑ <span>Generated on your computer. No upload.</span></div></div>
-    </section>
-
-    <section class="section video-section" id="video">
-      <div class="section-heading"><p class="eyebrow">PRESENTATION GUIDE</p><h2>A clear 8-minute project story.</h2><p>Use this sequence for the required video. Explain the tool and show the synthetic sample on this page; do not present it as a real AWS scan.</p></div>
-      <div class="timeline">
-        <div class="timeline-row"><time>0:00–0:45</time><div><strong>Problem and goal</strong><span>Why S3 settings can be confusing; what the checker is meant to help with.</span></div></div>
-        <div class="timeline-row"><time>0:45–1:40</time><div><strong>Scope and safety</strong><span>Read-only boundary, allowed account, expected-account guard, and what it will never do.</span></div></div>
-        <div class="timeline-row"><time>1:40–2:45</time><div><strong>Architecture and workflow</strong><span>Python CLI, boto3, STS, read-only S3 checks, JSON/HTML reports, and the optional localhost-only API.</span></div></div>
-        <div class="timeline-row"><time>2:45–4:15</time><div><strong>Checks and findings</strong><span>Explain BPA, policy status, ACL/Object Ownership, encryption, versioning, and logging.</span></div></div>
-        <div class="timeline-row"><time>4:15–5:15</time><div><strong>Walk through the report</strong><span>Show synthetic filters and evidence; explain PASS, REVIEW, UNKNOWN, and NOT_APPLICABLE.</span></div></div>
-        <div class="timeline-row"><time>5:15–6:20</time><div><strong>Local live-scan design</strong><span>Explain local AWS profile, token, origin allowlist, and no hosted credential storage.</span></div></div>
-        <div class="timeline-row"><time>6:20–7:15</time><div><strong>Testing and references</strong><span>Show the 18 mocked/unit and API-boundary tests; they make no AWS calls.</span></div></div>
-        <div class="timeline-row"><time>7:15–8:25</time><div><strong>Limitations and conclusion</strong><span>Be honest about no live account validation; distinguish configuration evidence from reachability or data access.</span></div></div>
-      </div>
-      <p class="video-footnote">Pacing guide totals about 8 minutes. Speak naturally and add your own explanation; do not claim work or live results you did not personally verify.</p>
     </section>
 
     <section class="final-cta"><div><p class="eyebrow">PROJECT STATUS · VERSION 0.4.0</p><h2>Small enough to explain.<br>Serious about evidence.</h2><p>A learning project that favors transparent scope, readable findings, and honest limitations.</p></div><a class="button light" href="#top">Back to top ↑</a></section>
