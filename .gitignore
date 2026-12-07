@@ -1,0 +1,22 @@
+# Python build and environment files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Local credentials and configuration
+.env
+.env.*
+.aws/
+
+# Generated scan outputs can contain sensitive account and bucket metadata
+s3check-report.json
+s3check-report.html
+scan-report.json
+scan-report.html
+report.json
+report.html
+*.report.json
