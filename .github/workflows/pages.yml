@@ -6,6 +6,7 @@ on:
     paths:
       - "docs/**"
       - ".github/workflows/pages.yml"
+      - "netlify.toml"
   workflow_dispatch:
 
 permissions:

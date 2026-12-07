@@ -4,23 +4,17 @@ A read-only tool for reviewing selected S3 configuration in an AWS account you a
 
 ## Status
 
-This is an early runnable prototype plus internship submission pack. It uses read-only AWS APIs for a configuration inventory. Automated tests use mocked clients; it has not been validated against a real AWS account. Review [`PROJECT_PROPOSAL.md`](PROJECT_PROPOSAL.md) and [`docs/GUIDE.md`](docs/GUIDE.md) before use. The public site's sample records are invented. Its optional live-scan panel only talks to a local backend started by the visitor; the static host has no AWS credentials and no hosted scanner.
+This is an early prototype that uses read-only AWS APIs for a configuration inventory. Automated tests use mocked clients; it has not been validated against a real AWS account. Review the [`user guide`](docs/GUIDE.md) before use. The public site's sample records are synthetic. Its optional live-scan panel only talks to a local backend started by the visitor; the static host has no AWS credentials and no hosted scanner.
 
 ## Project documents
 
-- [`docs/PRD.md`](docs/PRD.md): purpose, users, scope, and acceptance criteria.
 - [`docs/GUIDE.md`](docs/GUIDE.md): setup, safe use, findings, and next steps.
 - [`docs/architecture.md`](docs/architecture.md): components and data flow.
 - [`docs/rules.md`](docs/rules.md): initial checks and how to interpret them.
-- [`docs/DESIGN.md`](docs/DESIGN.md): report and command-line experience.
-- [`docs/COMPETITIVE_ANALYSIS.md`](docs/COMPETITIVE_ANALYSIS.md): ScoutSuite, Trivy, AWS-native, and MinIO comparison.
-- [`docs/DATABASE.md`](docs/DATABASE.md) and [`docs/API.md`](docs/API.md): MVP persistence and interface decisions.
-- [`docs/AWS_PERMISSIONS.md`](docs/AWS_PERMISSIONS.md): draft least-privilege permission map.
-- [`docs/IMPLEMENTATION_PLAN.md`](docs/IMPLEMENTATION_PLAN.md): phased build plan.
+- [`docs/API.md`](docs/API.md): local API endpoints and authentication.
+- [`docs/AWS_PERMISSIONS.md`](docs/AWS_PERMISSIONS.md): least-privilege permission map.
 - [`docs/VIDEO_WALKTHROUGH.md`](docs/VIDEO_WALKTHROUGH.md): timed script outline for an explanation longer than seven minutes.
-- [`docs/GITHUB_AND_DRIVE_SUBMISSION.md`](docs/GITHUB_AND_DRIVE_SUBMISSION.md): repository publishing, GitHub Pages, and Drive hand-in steps.
-- [`AGENTS.md`](AGENTS.md): coding and defensive-use rules.
-- [`docs/memory.md`](docs/memory.md): durable decisions and unresolved questions.
+- [`docs/GITHUB_AND_DRIVE_SUBMISSION.md`](docs/GITHUB_AND_DRIVE_SUBMISSION.md): publishing and submission guidance.
 
 ## Run locally
 
@@ -28,7 +22,7 @@ Use only an account you own or are explicitly authorized to assess. Install in a
 
 ## Project showcase
 
-Open [`docs/index.html`](docs/index.html) locally, or publish the `docs/` folder as GitHub Pages by following [`docs/GITHUB_AND_DRIVE_SUBMISSION.md`](docs/GITHUB_AND_DRIVE_SUBMISSION.md). The public site is a project explanation and synthetic demo. Its optional real-scan panel requires the visitor to start the local backend and configure their browser-origin allowlist.
+Open [`docs/index.html`](docs/index.html) locally, or publish the `docs/` folder through GitHub Pages or Netlify. GitHub Pages deployment is configured in the repository workflow; Netlify can publish `docs/` as its static directory. See [`docs/GITHUB_AND_DRIVE_SUBMISSION.md`](docs/GITHUB_AND_DRIVE_SUBMISSION.md) for setup. The public site is a project explanation and synthetic demo. Its optional real-scan panel requires the visitor to start the local backend and configure their browser-origin allowlist.
 
 ## Test locally
 
